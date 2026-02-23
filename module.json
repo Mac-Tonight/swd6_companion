@@ -1,0 +1,42 @@
+{
+  "name": "starwarsd6-essentialcompanion-od6s",
+  "title": "The Essential Companion to Star Wars D6 on OpenD6 Space",
+  "description": "A collection of Star Wars Roleplaying Game content to facilitate turning an OpenD6 Space game into a Star Wars D6 game.",
+  "version": "13.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "authors": [
+    { "name": "Darth Banjo" }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "od6s",
+        "type": "system"
+      }
+    ]
+  },
+  "languages": [
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
+  ],
+  "esmodules": [ "src/starwarsd6.mjs" ],
+  "styles": [ "css/styles.css" ],
+  "packs": [
+    { "name": "module-reupskills",      "label": "Star Wars D6 Skills",                          "path": "packs/module-reupskills/module-reupskills",           "type": "Item"  },
+    { "name": "module-advskills",       "label": "Star Wars D6 Advanced Skills",                  "path": "packs/module-advskills/module-advskills",             "type": "Item"  },
+    { "name": "module-forcepow",        "label": "Star Wars D6 Force Powers",                     "path": "packs/module-forcepow/module-forcepow",               "type": "Item"  },
+    { "name": "module-weaps",           "label": "Star Wars D6 Weapons",                          "path": "packs/module-weaps/module-weaps",                     "type": "Item"  },
+    { "name": "module-equip",           "label": "Star Wars D6 Personal Equipment",               "path": "packs/module-equip/module-equip",                     "type": "Item"  },
+    { "name": "module-bmacros",         "label": "Star Wars Macros",                              "path": "packs/module-bmacros/module-bmacros",                 "type": "Macro" },
+    { "name": "module-commodity",       "label": "Star Wars General Goods",                       "path": "packs/module-commodity/module-commodity",             "type": "Item"  },
+    { "name": "module-gamemasterchars", "label": "Star Wars D6 Gamemaster Characters",            "path": "packs/module-gamemasterchars/module-gamemasterchars", "type": "Actor" },
+    { "name": "module-starfs",          "label": "Star Wars D6 Starfighters",                     "path": "packs/module-starfs/module-starfs",                   "type": "Actor" },
+    { "name": "module-d6htemplates",    "label": "Star Wars D6 Character Templates",              "path": "packs/module-d6htemplates/module-d6htemplates",       "type": "Item"  },
+    { "name": "module-d6hitems",        "label": "Support Items for Templates",                   "path": "packs/module-d6hitems/module-d6hitems",               "type": "Item"  }
+  ],
+  "url": "https://github.com/DarthBanjo/starwarsd6-essentialcompanion-od6s",
+  "manifest": "https://raw.githubusercontent.com/DarthBanjo/starwarsd6-essentialcompanion-od6s/main/module.json",
+  "download": "https://github.com/DarthBanjo/starwarsd6-essentialcompanion-od6s/archive/refs/heads/main.zip"
+}
